@@ -1,0 +1,246 @@
+.vr-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.vr-home .vr-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+  gap: 2.5rem;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.vr-hero-content h1 {
+  font-size: clamp(2.3rem, 3vw + 1rem, 3.1rem);
+  margin: 0 0 0.75rem;
+  color: #0f172a;
+}
+
+.vr-hero-content p {
+  margin: 0 0 1.5rem;
+  color: #4b5563;
+  max-width: 34rem;
+}
+
+.vr-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.2rem;
+}
+
+.vr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.08s ease,
+    box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.vr-btn-primary {
+  background: #025d95;
+  color: #ffffff;
+  box-shadow: 0 14px 30px rgba(2, 93, 149, 0.35);
+}
+
+.vr-btn-primary:hover {
+  background: #01456f;
+  transform: translateY(-1px);
+}
+
+.vr-btn-ghost {
+  background: #ffffff;
+  color: #025d95;
+  border-color: rgba(148, 163, 184, 0.8);
+}
+
+.vr-btn-ghost:hover {
+  border-color: #025d95;
+  background: #eff6ff;
+}
+
+.vr-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #4b5563;
+}
+
+.vr-hero-tags span {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.65);
+  padding: 0.25rem 0.7rem;
+  background: #f9fafb;
+}
+
+.vr-hero-visual {
+  position: relative;
+  min-height: 220px;
+}
+
+.vr-hero-card {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #025d95, #0ea5e9);
+  box-shadow:
+    0 30px 60px rgba(15, 23, 42, 0.35),
+    0 60px 120px rgba(15, 23, 42, 0.25),
+    0 100px 200px rgba(15, 23, 42, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.vr-hero-card-logo {
+  box-sizing: border-box;
+}
+
+.vr-hero-logo {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.vr-section {
+  margin-top: 3rem;
+}
+
+.vr-section h2 {
+  margin: 0 0 1.4rem;
+  font-size: 1.4rem;
+  color: #0f172a;
+}
+
+.vr-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.vr-step {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+}
+
+.vr-step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #025d95;
+  color: #ffffff;
+  font-size: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.vr-step h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.vr-step p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Legal & GPS notice */
+.vr-legal-section h2 {
+  margin-bottom: 1rem;
+}
+
+.vr-legal-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  border-left: 4px solid #025d95;
+}
+
+.vr-legal-intro {
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.55;
+}
+
+.vr-gps-notice {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.vr-gps-notice h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.vr-gps-notice p {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.vr-gps-notice p:last-of-type {
+  margin-bottom: 0;
+  margin-top: 0.5rem;
+}
+
+.vr-gps-notice ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.35rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.vr-legal-footer {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .vr-home .vr-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vr-hero-visual {
+    order: -1;
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vr-page {
+    padding-inline: 1.1rem;
+  }
+
+  .vr-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
