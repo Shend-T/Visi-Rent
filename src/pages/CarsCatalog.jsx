@@ -33,7 +33,7 @@ function CarsCatalog() {
               </p>
               <p className="vr-car-price">
                 <span>{car.pricePerDay} €/day</span>
-                <span className="vr-car-price-note">sigurimi SIGMA</span>
+                <span className="vr-car-price-note">Sigurimi KASKO</span>
               </p>
               <div className="vr-car-footer">
                 <span className="vr-car-badge">{car.category}</span>

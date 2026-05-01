@@ -1,6 +1,6 @@
 import "./Footer.css";
 
-import { FaInstagram, FaFacebook } from "react-icons/fa";
+import { FaWhatsapp, FaInstagram, FaFacebook } from "react-icons/fa";
 
 const WHATSAPP_NUMBER = "+38345583663";
 const WHATSAPP_MESSAGE = encodeURIComponent(
@@ -30,7 +30,8 @@ function Footer() {
               rel="noreferrer"
               className="vr-footer-link vr-footer-whatsapp"
             >
-              WhatsApp
+              {/* WhatsApp */}
+              <FaWhatsapp size={20} />
             </a>
           </div>
 
@@ -56,14 +57,14 @@ function Footer() {
             >
               <FaInstagram />
             </a>
-            <a
+            {/* <a
               href={FACEBOOK_URL}
               target="_blank"
               rel="noreferrer"
               className="vr-footer-link"
             >
               <FaFacebook />
-            </a>
+            </a> */}
           </div>
         </div>
 

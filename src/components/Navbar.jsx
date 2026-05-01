@@ -23,6 +23,14 @@ function Navbar() {
           >
             Ballina
           </NavLink>
+          {/* <NavLink
+            to="/about"
+            className={({ isActive }) =>
+              `vr-nav-link${isActive ? " vr-nav-link-active" : ""}`
+            }
+          >
+            Rreth Nesh
+          </NavLink> */}
           <NavLink
             to="/cars"
             className={({ isActive }) =>

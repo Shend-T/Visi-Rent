@@ -77,9 +77,10 @@ function CarDetails() {
 
           <div className="vr-details-price">
             <span className="vr-details-price-main">
-              {car.pricePerDay} €/ dita
+              {/* {car.pricePerDay} €/ dita */}
+              Çmimi fleksibil.
             </span>
-            <span className="vr-details-price-note">Sigurimi SIGMA</span>
+            <span className="vr-details-price-note">Sigurimi KASKO</span>
           </div>
 
           <div className="vr-details-actions">

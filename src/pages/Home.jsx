@@ -7,10 +7,10 @@ function Home() {
     <main className="vr-page vr-home">
       <section className="vr-hero">
         <div className="vr-hero-content">
-          <h1>Merr veturën më të mirë me qira.</h1>
+          <h1>Merr me qera veturën më të mirë.</h1>
           <p>
             Zgjidhni nga një makinë të besueshme për udhëtimin tuaj të ardhshëm.
-            Periudha fleksibile qiraje, çmime transparente dhe shërbim miqësor.
+            Periudha fleksibile qeraje, çmime transparente dhe shërbim miqësor.
           </p>
           <div className="vr-hero-actions">
             <Link to="/cars" className="vr-btn vr-btn-primary">
@@ -57,6 +57,24 @@ function Home() {
         </div>
       </section>
 
+      <section
+        id="how-it-works"
+        className="vr-section"
+        // style={{ margin: "-a5vh 0" }}
+      >
+        <h2>Rreth Nesh</h2>
+
+        <p>
+          Rent a Car VISI SH.P.K. është kompani e specializuar në ofrimin e
+          shërbimeve të makinave me qira në Prishtinë dhe më gjerë. Ne ofrojmë
+          automjete të mirëmbajtura, të sigurta dhe me çmime konkurruese, duke
+          garantuar komoditet dhe besueshmëri për çdo klient. Qëllimi ynë është
+          të ofrojmë shërbim të shpejtë, korrekt dhe fleksibil, duke u
+          përshtatur me nevojat e klientëve tanë, si për përdorim personal ashtu
+          edhe biznesor.
+        </p>
+      </section>
+
       <section id="legal-gps-notice" className="vr-section vr-legal-section">
         <h2>Legaliteti</h2>
         <div className="vr-legal-card">
@@ -84,9 +102,9 @@ function Home() {
               <li>Distanca e përshkuar dhe historiku i udhëtimit</li>
             </ul>
             <p>
-              Këto të dhëna përdoren për menaxhimin e flotës, sigurinë, qëllime
-              dhe për të siguruar pajtueshmërinë me marrëveshjen e qirasë. Duke
-              përfunduar një qira, ju pranoni këtë mbledhje dhe përdorim të të
+              Këto të dhëna përdoren për menaxhimin e flotës, sigurinë, dhe për
+              të siguruar pajtueshmërinë me marrëveshjen e qirasë. Duke marrë
+              një makinë me qera, ju pranoni këtë mbledhje dhe përdorim të të
               dhënave.
             </p>
           </div>
