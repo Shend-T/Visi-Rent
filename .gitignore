@@ -23,6 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-public
-src/assets
-src/shared/assets
+# public
+# src/assets
+# src/shared/assets
