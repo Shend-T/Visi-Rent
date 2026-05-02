@@ -37,6 +37,11 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
+
+  transition: all 0.1s ease-in;
+}
+.vr-car-card:hover .vr-car-image {
+  transform: scale(1.05);
 }
 
 .vr-car-image img {
@@ -113,3 +118,14 @@
   }
 }
 
+.on-load-anim-card {
+  animation: fadein 0.75s;
+}
+@keyframes fadein {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 1;
+  }
+}

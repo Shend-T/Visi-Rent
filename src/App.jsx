@@ -9,6 +9,8 @@ import About from "./pages/About.jsx";
 import CarsCatalog from "./pages/CarsCatalog.jsx";
 import CarDetails from "./pages/CarDetails.jsx";
 
+import NotFound from "./components/NotFound.jsx";
+
 function App() {
   return (
     <BrowserRouter>
@@ -18,8 +20,10 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             {/* <Route path="/about" element={<About />} /> */}
-            <Route path="/cars" element={<CarsCatalog />} />
-            <Route path="/cars/:id" element={<CarDetails />} />
+            <Route path="/veturat" element={<CarsCatalog />} />
+            <Route path="/veturat/:id" element={<CarDetails />} />
+
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </div>
         <Footer />

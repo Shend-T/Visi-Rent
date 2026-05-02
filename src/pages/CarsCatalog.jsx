@@ -6,14 +6,14 @@ import { cars } from "../shared/mockCars";
 function CarsCatalog() {
   return (
     <main className="vr-page vr-catalog">
-      <header className="vr-page-header">
+      <header className="vr-page-header on-load-anim-card">
         <h1>Veturat Tona</h1>
         <p>Zgjedh makinën që të pëlqen ty më së shumti.</p>
       </header>
 
       <section className="vr-catalog-grid">
         {cars.map((car) => (
-          <article key={car.id} className="vr-car-card">
+          <article key={car.id} className="vr-car-card on-load-anim-card">
             <div className="vr-car-image">
               {car.image ? (
                 <img
@@ -29,7 +29,7 @@ function CarsCatalog() {
             <div className="vr-car-body">
               <h2>{car.name}</h2>
               <p className="vr-car-meta">
-                {car.transmission} · {car.doors} Ulese · {car.fuel}
+                {car.transmission} · {car.seats} Ulëse · {car.fuel}
               </p>
               <p className="vr-car-price">
                 <span>{car.pricePerDay} €/day</span>
@@ -37,7 +37,10 @@ function CarsCatalog() {
               </p>
               <div className="vr-car-footer">
                 <span className="vr-car-badge">{car.category}</span>
-                <Link to={`/cars/${car.id}`} className="vr-btn vr-btn-primary">
+                <Link
+                  to={`/veturat/${car.id}`}
+                  className="vr-btn vr-btn-primary"
+                >
                   Shiko Detajet!
                 </Link>
               </div>
